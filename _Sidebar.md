@@ -12,7 +12,9 @@
 ### Server
 
 * [Init](Init)
-* [Configration](Configration)
+* [Configuration](Configuration)
+* [Splash Screen](Splashscreen)
+* [Policy](Policy)
 
 ### Resources
 

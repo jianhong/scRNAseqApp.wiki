@@ -87,7 +87,7 @@ If all three checks succeed, the basic server installation is complete.
 
 ## 6. Configure the Application
 
-Please refer [Configration section](Configration).
+Please refer [Configuration section](Configuration)).
 
 ## 7. Prepare Data
 
@@ -181,4 +181,8 @@ For a production deployment, consider (all optional):
 
 Large single-cell datasets can consume substantial memory. Monitor server resources when multiple users access the application simultaneously.
 
-## 12. 
+## 12. Splash screen
+
+Please refer [Splash Screen](Splashscreen)
+
+## 13. 
