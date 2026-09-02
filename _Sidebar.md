@@ -9,6 +9,11 @@
 
 * [FAQ](FAQ)
 
+### Server
+
+* [Init](Init)
+* [Configration](Configration)
+
 ### Resources
 
 * [GitHub Repository](https://github.com/jianhong/scRNAseqApp)

@@ -38,8 +38,6 @@ if (!requireNamespace("remotes", quietly = TRUE))
 remotes::install_github("jianhong/scRNAseqApp")
 ```
 
-Replace `jianhong/scRNAseqApp` with the actual GitHub repository.
-
 ## Verify the Installation
 
 After installation, check that the package loads correctly:
