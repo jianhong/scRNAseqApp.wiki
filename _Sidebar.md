@@ -15,6 +15,7 @@
 * [Configuration](Configuration)
 * [Splash Screen](Splashscreen)
 * [Policy](Policy)
+* [User IP](IPinfo)
 
 ### Resources
 
