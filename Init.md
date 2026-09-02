@@ -185,4 +185,6 @@ Large single-cell datasets can consume substantial memory. Monitor server resour
 
 Please refer [Splash Screen](Splashscreen)
 
-## 13. 
+## 13. Privacy Policy
+
+Please refer [Policy Page](Policy)
