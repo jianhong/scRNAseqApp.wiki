@@ -4,18 +4,32 @@
 
 * [Home](Home)
 * [Installation](Installation)
-
-### Documentation
-
 * [FAQ](FAQ)
 
-### Server
+### Application
+
+* [Introduction](Introduction)
+* [Home Page](Aboutpage)
+* [Cell Info vs Gene Expression](CellinfoGeneexpr)
+* [ATAC track vs Gene Score](Genescore)
+* [Gene score vs Gene Expression](GenescoreGeneexpr)
+* [Cell Info vs Molecule](CellinfoMolecule)
+* [Co-Expression](Coexpression)
+* [Stats](Statsplot)
+* [Explorer](Explorer)
+* [Downloader](Downloader)
+* [User Login](Login)
+* [DarkMode](Darkmode)
+
+### Administration
 
 * [Init](Init)
 * [Configuration](Configuration)
 * [Splash Screen](Splashscreen)
 * [Policy](Policy)
 * [User IP](IPinfo)
+* [User managment](Usermanagment)
+* [Theme](Theme)
 
 ### Resources
 
