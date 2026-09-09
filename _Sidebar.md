@@ -17,7 +17,7 @@
 * [Co-Expression](Coexpression)
 * [Stats](Statsplot)
 * [Explorer](Explorer)
-* [Downloader](Downloader)
+* [Issues](Issues)
 * [User Login](Login)
 * [DarkMode](Darkmode)
 
@@ -30,6 +30,7 @@
 * [User IP](IPinfo)
 * [User managment](Usermanagment)
 * [Theme](Theme)
+* [Downloader](Downloader)
 
 ### Resources
 
