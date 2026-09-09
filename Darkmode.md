@@ -1,0 +1,1 @@
+Click on darkmode icon will switch the UI between dark mode and light mode.
