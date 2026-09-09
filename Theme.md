@@ -125,15 +125,15 @@ bs_theme(
 
 Any custom theme should be tested thoroughly with the application before deployment to ensure that all application components remain readable and visually consistent.
 
-### Potential Conflict with [Dark Mode](Darkmode)
+### Potential Conflict with Dark Mode
 
 The application also provides a **[Dark Mode](Darkmode)** toggle that allows users to switch between light and dark display modes. The functionality of this toggle depends on the selected `bs_theme`.
 
-If the selected theme supports [dark Mode](Darkmode), the **[Dark Mode](Darkmode)** toggle will work as expected. However, some custom themes may not provide appropriate dark-mode support. In such cases, switching to [Dark Mode](Darkmode) may have limited or unexpected effects, and some UI components may not change correctly.
+If the selected theme supports dark mode, the **Dark Mode** toggle will work as expected. However, some custom themes may not provide appropriate dark-mode support. In such cases, switching to Dark Mode may have limited or unexpected effects, and some UI components may not change correctly.
 
-When customizing the application theme, please **consider its compatibility with [Dark Mode](Darkmode)** and test both light and dark modes before deploying the application.
+When customizing the application theme, please **consider its compatibility with Dark Mode** and test both light and dark modes before deploying the application.
 
-> **Important:** Always test the customized theme with the application's **[Dark Mode](Darkmode)** toggle to ensure that all UI components and visualization panels remain readable and consistent in both modes.
+> **Important:** Always test the customized theme with the application's **Dark Mode** toggle to ensure that all UI components and visualization panels remain readable and consistent in both modes.
 
 ## Recommended Workflow
 
