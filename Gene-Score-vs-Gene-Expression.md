@@ -1,0 +1,1 @@
+In this tab, users can visualize two feature informations side-by-side or in one figure.
