@@ -9,7 +9,8 @@ Welcome to the scRNAseqApp wiki!
 If you are new to scRNAseqApp, start with:
 
 1. [Installation](Installation)
-2. [FAQ](FAQ)
+2. [Introduction](Introduction)
+3. [FAQ](FAQ)
 
 ## Documentation
 

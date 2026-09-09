@@ -1,4 +1,4 @@
-[Home](Home) · [Installation](Installation) · [FAQ](FAQ) · [Report an Issue](https://github.com/jianhong/scRNAseqApp/issues/new/choose)
+[Home](Home) ·[Introduction](Introduction) · [FAQ](FAQ) · [Report an Issue](https://github.com/jianhong/scRNAseqApp/issues/new/choose)
 
 ---
 
