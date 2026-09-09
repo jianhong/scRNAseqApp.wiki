@@ -30,6 +30,8 @@
 * [User IP](IPinfo)
 * [User managment](Usermanagment)
 * [Theme](Theme)
+* [Banner and favicon](Banner)
+* [Footer](Footer)
 * [Downloader](Downloader)
 
 ### Resources
