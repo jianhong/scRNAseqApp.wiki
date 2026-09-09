@@ -8,7 +8,7 @@ For basic information about the **Cell Information Plot**, please refer to the [
 
 ## Molecules Plot
 
-The **Molecules Plot** provides the following controls:
+The **[Molecules Plot](https://youtu.be/8hJjRvAcxwI)** provides the following controls:
 
 * A **multiple-selection dropdown menu** for selecting molecules to display. The dropdown initially shows the top 20 available molecules.
 * A **Field of View (FOV)** dropdown menu for selecting the FOV to display.

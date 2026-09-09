@@ -15,7 +15,7 @@ The cell information can be further **split by an additional cell information va
 
 Users can customize the visualization using the following options:
 
-* **Plot Type**: Select **Violin Plot** or **Boxplot**.
+* **Plot Type**: Select **[Violin Plot](https://youtu.be/AvtCD20MWdg)** or **Boxplot**.
 * **Show Data Points**: Show or hide individual data points.
 * **Add Noise**: Add random noise (jitter) to the data points to improve their visibility.
 * **Reorder Groups**: Change the order of groups displayed in the plot.

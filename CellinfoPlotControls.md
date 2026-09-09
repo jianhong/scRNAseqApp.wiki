@@ -4,7 +4,7 @@ The **Cell Information Plot Controls** provide options for filtering cells and c
 
 ## Subset Current Selected Cells by Percentage
 
-This option allows users to display a percentage of the currently selected cells.
+This option allows users to [display a percentage of the currently selected cells](https://youtu.be/f2Q_QSaiRCw).
 
 * **100%**: Display all cells.
 * **50%**: Display 50% of the cells.
@@ -24,7 +24,7 @@ Controls the order in which cells are drawn in the plot.
 
 ## Show Cell Information Labels
 
-Controls whether cell information labels are displayed in the plot.
+[Controls whether cell information labels](https://youtu.be/BhB5wa81YWY) are displayed in the plot.
 
 ## Cell Information Labels to Show
 
@@ -36,7 +36,7 @@ By default, the labels correspond to the cell information selected for the plot.
 
 By default, filtered cells are displayed as gray points in the background.
 
-When **Hide Filtered Cells** is selected, filtered cells are removed from the plot completely.
+When **[Hide Filtered Cells](https://youtu.be/Em_77Kl-8yM)** is selected, filtered cells are removed from the plot completely.
 
 ## Show Lineages
 

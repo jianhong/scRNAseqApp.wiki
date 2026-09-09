@@ -6,7 +6,7 @@ If the plot region has been changed by manually setting the axis limits or by dr
 
 ## Axis Linkage for Side-by-Side Plots
 
-When the plot is displayed side-by-side with another plot, the X/Y axes are linked by default. Changing the axis range in one plot will also update the other plot.
+When the plot is displayed side-by-side with another plot, the X/Y axes are [linked](https://youtu.be/mDMnZsp9Oaw) by default. Changing the axis range in one plot will also update the other plot.
 
 To disable the linkage:
 

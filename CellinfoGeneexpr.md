@@ -71,7 +71,7 @@ The **Plot Controls**, **Plot Panel**, and **Download Panel** are the same as th
 
 ## Cell Deconvolution Plots
 
-The **Cell Deconvolution Plot** is used to visualize cell-type deconvolution results, when available.
+The **[Cell Deconvolution Plot](https://youtu.be/JaMJ3oSPuSM)** is used to visualize cell-type deconvolution results, when available.
 
 The application displays a maximum of **5,000 cells**. If more than 5,000 cells are available, a different subset of cells may be displayed each time the plot is generated.
 

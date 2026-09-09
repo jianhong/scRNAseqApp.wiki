@@ -2,10 +2,10 @@
 
 This tab is used to investigate **gene co-expression** and contains four submodules:
 
-1. **Gene Expression vs. Gene Expression** — Side-by-side plots of the expression of two genes.
-2. **Gene Co-expression** — Color-coded visualization of the expression of two genes in a single plot.
-3. **3D Gene Co-expression** — A 3D visualization of the log2 fold changes of two genes in relation to a dimension reduction.
-4. **Sunburst Plot** — Visualization of the expression patterns of multiple genes.
+1. **Gene Expression vs. Gene Expression**: Side-by-side plots of the expression of two genes.
+2. **Gene Co-expression**: Color-coded visualization of the expression of two genes in a single plot.
+3. **3D Gene Co-expression**: A 3D visualization of the log2 fold changes of two genes in relation to a dimension reduction.
+4. **Sunburst Plot**: Visualization of the expression patterns of multiple genes.
 
 For each submodule, the **Top Panel** is used to control cell selection and plot parameters. Please refer to the [Top Controller Panel](Topcontroller) for more details.
 
@@ -78,10 +78,10 @@ The cell statistics table summarizes the expression patterns of the two selected
 
 The table includes the **number of cells** and the **percentage of cells with expression > 0** for each category:
 
-* **Both** — Both genes are expressed.
-* **Gene 1** — Only Gene 1 is expressed.
-* **Gene 2** — Only Gene 2 is expressed.
-* **None** — Neither gene is expressed.
+* **Both**: Both genes are expressed.
+* **Gene 1**: Only Gene 1 is expressed.
+* **Gene 2**: Only Gene 2 is expressed.
+* **None**: Neither gene is expressed.
 
 ## 3D Gene Co-expression
 
@@ -89,9 +89,9 @@ This submodule visualizes the relationship between the expression of two genes a
 
 After applying cell subset filters in the [Top Controller Panel](Topcontroller), the plot displays:
 
-* **X-axis** — Dimension 1
-* **Y-axis** — Dimension 2
-* **Z-axis** — Log2 fold change
+* **X-axis**: Dimension 1
+* **Y-axis**: Dimension 2
+* **Z-axis**: Log2 fold change
 
 The plot is powered by **Plotly.js** and supports interactive exploration. Users can:
 
@@ -116,12 +116,12 @@ When this option is unchecked, cells in which one or more selected genes have no
 
 The available plot types include:
 
-* **Sunburst** — Displays the relative expression pattern for each cell as a sunburst plot.
-* **Pie** — Displays the expression pattern as a pie chart.
-* **Donut** — Similar to a pie chart, but with a transparent center.
-* **Bar** — Displays relative expression as a bar plot.
-* **Density** — Displays the expression relationship between two genes. This plot type supports a maximum of two genes and is similar to a FACS plot.
-* **Stream** — Displays expression patterns as a stream plot.
-* **Sum** — Represents the combined expression of the selected genes using their sum.
-* **Max** — Represents the expression using the maximum expression value among the selected genes.
-* **Mean** — Represents the expression using the mean expression value of the selected genes.
+* **Sunburst**: Displays the relative expression pattern for each cell as a sunburst plot.
+* **Pie**: Displays the expression pattern as a pie chart.
+* **Donut**: Similar to a pie chart, but with a transparent center.
+* **Bar**: Displays relative expression as a bar plot.
+* [**Density**](https://youtu.be/aPX3__QWVzI): Displays the expression relationship between two genes. This plot type supports a maximum of two genes and is similar to a FACS plot.
+* **Stream**: Displays expression patterns as a stream plot.
+* **Sum**: Represents the combined expression of the selected genes using their sum.
+* **Max**: Represents the expression using the maximum expression value among the selected genes.
+* **Mean**: Represents the expression using the mean expression value of the selected genes.

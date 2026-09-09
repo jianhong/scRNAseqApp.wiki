@@ -2,7 +2,7 @@
 
 Displays cell segmentation information, primarily for **2D spatial sequencing data**.
 
-When **Show Cell Segmentation** is selected, the following additional controls become available:
+When **[Show Cell Segmentation](https://youtu.be/enlpzTGAHc8)** is selected, the following additional controls become available:
 
 * **Cell Segmentation Alpha**: Controls the transparency of the cell segmentation.
 * **Show Cell Segmentation Border**: Displays the cell segmentation boundaries.
