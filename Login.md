@@ -1,0 +1,1 @@
+Login is powered by **shinymanager** package.
