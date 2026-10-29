@@ -5,7 +5,8 @@ This tab is used to investigate **gene co-expression** and contains four submodu
 1. **Gene Expression vs. Gene Expression**: Side-by-side plots of the expression of two genes.
 2. **Gene Co-expression**: Color-coded visualization of the expression of two genes in a single plot.
 3. **3D Gene Co-expression**: A 3D visualization of the log2 fold changes of two genes in relation to a dimension reduction.
-4. **Sunburst Plot**: Visualization of the expression patterns of multiple genes.
+4. **Multiple Gene Pairs Co-expression**: Visualization of the **Reciprocal Expression Index (REI)** for multiple gene pairs.
+5. **Sunburst Plot**: Visualization of the expression patterns of multiple genes.
 
 For each submodule, the **Top Panel** is used to control cell selection and plot parameters. Please refer to the [Top Controller Panel](Topcontroller) for more details.
 
