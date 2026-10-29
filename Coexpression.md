@@ -100,6 +100,48 @@ The plot is powered by **Plotly.js** and supports interactive exploration. Users
 * Rotate the 3D view.
 * Export the current view as a PNG image.
 
+## Multiple Gene Pairs Co-expression
+
+This submodule visualizes the **Reciprocal Expression Index (REI)** for multiple gene pairs using bar plots.
+
+### Reciprocal Expression Index (REI)
+
+The **REI** is an adjusted index of reciprocal expression, calculated using the following formula:
+
+$$
+\mathrm{REI} = 2 \cdot \left(
+\frac{\max(x) + K}{\sum(x) + 2K} - 0.5
+\right)
+$$
+
+where:
+
+* \(x\) represents the counts of cells expressing each gene (>0) in a pair.
+* \(K\) is a pseudocount used to smooth the index when counts are low. A larger \(K\) pulls the REI closer to zero.
+
+The **REI** reflects the balance of cell counts between the two genes. Values closer to zero indicate more balanced counts, whereas larger absolute values indicate a greater imbalance.
+
+### Gene Pair Input
+
+Enter gene pairs in the **Gene List** input area. Separate the two genes in each pair with a comma (`,`), and separate pairs using a semicolon (`;`) or a newline.
+
+A maximum of **50 gene pairs** can be entered.
+
+For example:
+
+```text
+geneA,geneB;
+geneC,geneD;
+geneE,geneF
+```
+
+### Plot Controls
+
+* **Pseudocount** — Sets the \(K\) value used in the REI calculation. Increasing this value pulls the REI closer to zero, particularly for gene pairs with low cell counts.
+* **Group By** — Groups cells according to the selected cell information and calculates the cell counts for each subgroup.
+* **Plot Order** — By default, gene pairs are ordered in descending order of their maximum REI values. Users can customize the order by dragging and dropping the gene pairs in the reordering interface.
+
+
 ## Sunburst Plot
 
 The **Sunburst Plot** submodule visualizes the expression patterns of multiple genes grouped by categorical cell information, such as **library** or **cluster**.
