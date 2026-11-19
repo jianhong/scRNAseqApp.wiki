@@ -30,12 +30,14 @@ Please refer [Installation section](Installation). Please note that the installa
 
 In a R session run scInit() after load the scRNAseqApp library.
 
+  ⚠️ **Warning:* Please change the default root user name and password when you init the app!
+
 ```r
 library(scRNAseqApp)
 ## If the shiny server root folder is /srv/shiny-server/
 ## and make sure the folder are writable for current R session
 pulish_folder="/srv/shiny-server/"
-scInit(app_path=pulish_folder)
+scInit(app_path=pulish_folder, password="aSafePWD")
 ```
 
 This sets up the required directory structure, database, and configuration files.
