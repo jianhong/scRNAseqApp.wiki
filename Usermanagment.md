@@ -33,6 +33,54 @@ Conceptually, the authentication process is:
 6. If authentication succeeds, the application UI becomes available.
 7. The authenticated session can be used by the application to identify the current user and apply user-specific access rules.
 
+## Force password validity period
+
+`shinymanager` also provides several R options for configuring user management and authentication security. Below are two important options recommended for improving the security of your application.
+
+### Password Validity Period
+
+The `shinymanager.pwd_validity` option controls how long a password remains valid (in days). By default, it is set to `Inf`, meaning passwords do not expire.
+
+For example, to require users to change their passwords every 180 days, set:
+
+```r
+options("shinymanager.pwd_validity" = 180)
+```
+
+### Password Failure Limit
+
+The `shinymanager.pwd_failure_limit` option controls the maximum number of consecutive failed login attempts allowed before a user account is locked. By default, it is set to `Inf`, meaning there is no limit on failed login attempts.
+
+For example, to lock a user account after five consecutive incorrect password attempts, set:
+
+```r
+options("shinymanager.pwd_failure_limit" = 15)
+```
+
+### Deployment Example
+
+For better application security, consider configuring both options before launching the application:
+
+```r
+options(
+    "shinymanager.pwd_validity" = 365,
+    "shinymanager.pwd_failure_limit" = 10
+)
+
+scRNAseqApp(app_path = "publish_folder")
+```
+
+In this example:
+
+- Users must change their passwords every **365 days**.
+- User accounts are locked after **10 consecutive failed login attempts**.
+
+These settings help enforce regular password updates and reduce the risk of unauthorized access through repeated password-guessing attempts. For regular users, we recommend that the root user set user expiration dates through the user management interface. For the root account itself, however, we recommend using the `pwd_validity` option to enforce regular password changes. Unlike setting an expiration date through the management interface, which could lock the root account after the expiration date, `pwd_validity` prompts the root user to change their password after login when the validity period expires. This helps keep the root account accessible while maintaining regular password updates.
+
+To clarify, **account expiration** determines how long the username remains active, whereas **password validity** determines how long the password can be used before it must be changed.
+
+In practice, for a lab-shared account, we recommend setting the account expiration date slightly earlier than the `pwd_validity` period. This prevents the shared account from unexpectedly redirecting users to the password change page when someone logs in.
+
 ## Session Management
 
 Authentication is maintained for the duration of the user's Shiny session. The application can access the authenticated user's information through the `shinymanager` authentication object.
