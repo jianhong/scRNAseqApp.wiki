@@ -30,7 +30,7 @@ Please refer [Installation section](Installation). Please note that the installa
 
 In a R session run scInit() after load the scRNAseqApp library.
 
-  ⚠️ **Warning:* Please change the default root user name and password when you init the app!
+  ⚠️ **Warning:** Please change the default root user name and password when you init the app!
 
 ```r
 library(scRNAseqApp)
