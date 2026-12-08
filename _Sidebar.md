@@ -14,6 +14,7 @@
 * [ATAC track vs Gene Score](Genescore)
 * [Gene score vs Gene Expression](GenescoreGeneexpr)
 * [Cell Info vs Molecule](CellinfoMolecule)
+* [Interaction Heatmaps](HicHeatmaps)
 * [Co-Expression](Coexpression)
 * [Stats](Statsplot)
 * [Explorer](Explorer)

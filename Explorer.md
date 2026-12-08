@@ -22,6 +22,22 @@ Each submodule reuses the corresponding plot module available in other tabs. For
 * [Co-expression](Coexpression)
 * [Stats](Statsplot)
 
+### Specific Submodule: Peak Expression
+
+The **Peak Expression** submodule allows users to explore peak accessibility across dimensionality reduction embeddings, such as UMAP, when peak-to-gene associations are available.
+
+Users can select a target gene from the **Linked Gene** dropdown menu. The module automatically populates the coordinate dropdown with all peaks linked to the selected gene. Selecting a genomic region displays its peak accessibility values across the selected dimensionality reduction embedding.
+
+#### Data Organization
+
+All data required by this submodule should be stored within the dataset folder.
+
+The data files are organized as follows:
+
+- **Peak accessibility:** Peak accessibility values are stored in `sc1atac.h5`.
+- **Peak coordinates:** Genomic coordinates of the peaks are stored in `sc1peak.rds`.
+- **Peak-to-gene links:** Associations between peaks and their target genes are stored in `sc1link.rds`.
+
 ## Submodule Controls
 
 Each submodule plot provides four buttons for adjusting the layout:
@@ -45,4 +61,3 @@ The [lasso selection](https://youtu.be/twTbALi4lZg) workflow is:
 4. Adjust the lasso selection using the **New**, **Add**, or **Del** lasso types. Select the desired region and click **Set Lasso Selection**. The updated selection will not be reflected in the other plots until **Apply Lasso Selection** is clicked in the Top Panel.
 5. Click **Apply Lasso Selection** in the Top Panel to apply the lasso selection to all plots.
 6. Optionally, download the **CSV** file containing the cell IDs from the applied lasso selection. These cell IDs can be used for downstream analysis.
-
