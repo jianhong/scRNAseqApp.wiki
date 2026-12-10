@@ -25,14 +25,3 @@ This submodule is similar to the **Gene Co-expression** plot for two different g
 Gene score reflects chromatin accessibility associated with regulatory regions of a gene, particularly its promoter region. This plot can therefore be used to investigate the relationship between chromatin accessibility and gene expression, and to assess whether increased chromatin accessibility is associated with increased gene expression.
 
 For more details about the plot controls and visualization methods, please refer to the **Gene Co-expression** section in [Co-expression](Coexpression).
-
-## Data Organization
-
-All data required by this module should be stored within the dataset folder.
-
-The data files are organized as follows:
-
-- **Gene scores:** Gene score values are stored in `sc1gscore.h5`, while the corresponding gene name index is stored in `sc1gsgene.rds`.
-- **ATAC coverage tracks:** BigWig files containing ATAC coverage signals should be stored in the `bws/` subdirectory. They should be further organized into subdirectories corresponding to the groups defined in `geneinfo`, maintaining consistent group names and directory structures.
-- **Peak-to-gene links:** If associations between peaks and their target genes are available, they should be stored in `sc1link.rds`.
-- **Peak coordinates:** Genomic coordinates of the peaks are stored in `sc1peak.rds`.

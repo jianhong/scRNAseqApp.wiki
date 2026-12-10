@@ -39,15 +39,3 @@ The tracks can be grouped according to the selected cell information. The groupi
 ### Download Panel
 
 Please refer to the [Download Panel](Downloadpannel) for information about downloading plots and data.
-
-## Data Organization
-
-All data required by this module should be stored within the dataset folder.
-
-The data files are organized as follows:
-
-- **Gene scores:** Gene score values are stored in `sc1gscore.h5`, while the corresponding gene name index is stored in `sc1gsgene.rds`.
-- **Gene expression:** Gene expression values are stored in `sc1gexpr.h5`, while the corresponding gene name index is stored in `sc1gene.rds`.
-- **ATAC coverage tracks:** BigWig files containing ATAC coverage signals should be stored in the `bws/` subdirectory. They should be further organized into subdirectories corresponding to the groups defined in `geneinfo`, maintaining consistent group names and directory structures.
-- **Peak-to-gene links:** If associations between peaks and their target genes are available, they should be stored in `sc1link.rds`.
-- **Peak coordinates:** Genomic coordinates of the peaks are stored in `sc1peak.rds`.

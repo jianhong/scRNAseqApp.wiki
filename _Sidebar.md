@@ -26,6 +26,7 @@
 
 * [Init](Init)
 * [Configuration](Configuration)
+* [Data Organization](Organization)
 * [Splash Screen](Splashscreen)
 * [Policy](Policy)
 * [User IP](IPinfo)

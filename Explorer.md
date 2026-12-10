@@ -28,16 +28,6 @@ The **Peak Expression** submodule allows users to explore peak accessibility acr
 
 Users can select a target gene from the **Linked Gene** dropdown menu. The module automatically populates the coordinate dropdown with all peaks linked to the selected gene. Selecting a genomic region displays its peak accessibility values across the selected dimensionality reduction embedding.
 
-#### Data Organization
-
-All data required by this submodule should be stored within the dataset folder.
-
-The data files are organized as follows:
-
-- **Peak accessibility:** Peak accessibility values are stored in `sc1atac.h5`.
-- **Peak coordinates:** Genomic coordinates of the peaks are stored in `sc1peak.rds`.
-- **Peak-to-gene links:** Associations between peaks and their target genes are stored in `sc1link.rds`.
-
 ## Submodule Controls
 
 Each submodule plot provides four buttons for adjusting the layout:

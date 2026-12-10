@@ -12,11 +12,22 @@ The module uses **HiGlass.js** as its frontend visualization framework to displa
 
 ### Factor Selection
 
-Users can select from the available factors or experimental groups. Each factor corresponds to a subdirectory within the `cools` directory, excluding the reserved `interactions` and `gene_annotations` directories.
+Users can select from the available factors or experimental groups.
 
 ### Heatmap Comparison
 
-The module supports side-by-side comparison of two heatmaps, allowing users to explore differences in chromatin interaction patterns between selected factors or experimental groups.
+This module supports side-by-side comparison of two or more heatmaps, allowing users to explore differences in chromatin interaction patterns across selected factors or experimental groups.
+
+Two heatmap viewers are provided:
+
+- **Viewer 1 (Main Cooler Viewer):** The primary viewer for comparing heatmaps. By default, it displays two heatmaps side by side with synchronized genomic positions and zoom levels.
+- **Viewer 2 (Mini Viewer):** Located in the upper-right corner, this viewer allows users to create a mini-preview of the regions or datasets of interest. Once the desired views are configured, click **"Copy the views 2 to views 1"** to transfer the view configurations to the main Cooler Viewer.
+
+To compare more than two heatmaps, use the **"Cooler viewer 1"** selection input to select multiple available Cooler files. The selected heatmaps will be displayed side by side in the main viewer.
+
+**Note:** Avoid selecting too many Cooler files simultaneously, as loading multiple heatmaps can create network bottlenecks and affect application performance.
+
+Powered by **HiGlass.js**, the module also allows users to customize viewer configurations to access additional features and functionalities.
 
 ### Visualization Layout
 
@@ -33,45 +44,3 @@ Users can navigate to genomic regions using the search bar in two ways:
 
 - **Coordinate search:** Enter genomic coordinates to jump directly to a specific genomic region.
 - **Gene search:** Search by gene name to navigate to the corresponding genomic location.
-
-## Data Organization
-
-All data required by this module should be stored in a subdirectory named `cools` within the dataset folder.
-
-The `cools` directory contains three types of data:
-
-- **Factor-specific subdirectories:** Each subdirectory contains `.mcool` files representing chromatin interaction profiles for a particular factor or experimental group.
-- **`interactions/`:** Contains BEDPE files describing the detected chromatin interactions.
-- **`gene_annotations/`:** Contains gene annotation files used to display gene models.
-
-The BEDPE files in the `interactions/` directory must have the same filename prefix as their corresponding `.mcool` files. Importantly, interaction BEDPE files are shared across factor directories when the `.mcool` files have the same filename prefix.
-
-For example, a project directory may have the following structure:
-
-```
-project_folder/
-├── group1/
-│   ├── profile1.mcool
-│   └── profile2.mcool
-├── group2/
-│   ├── profile1.mcool
-│   └── profile3.mcool
-├── interactions/
-│   ├── profile1.bedpe
-│   ├── profile2.bedpe
-│   └── profile3.bedpe
-└── gene_annotations/
-    └── geneAnnotationsExonUnions.bed
-```
-
-**File matching:** The module matches interaction files to `.mcool` files based on their filename prefixes. For example, loading either `group1/profile1.mcool` or `group2/profile1.mcool` will load the same `interactions/profile1.bedpe` file.
-
-## Gene Annotations
-
-The gene annotation file must be named:
-
-`geneAnnotationsExonUnions.bed`
-
-This file provides gene models for visualization in HiGlass. A symbolic link (soft link) to the annotation file is also supported.
-
-To generate this file, follow the [HiGlass Clodius gene annotation documentation](https://github.com/higlass/clodius/blob/main/docs/genomic/gene-annotation.rst).
