@@ -33,3 +33,11 @@ The application provides interactive tools for exploring single-cell RNA-seq dat
 ### Troubleshooting
 
 If you encounter an error during installation or while running the application, see the [FAQ](FAQ) page first.
+
+## Acknowledgments
+
+This work was supported by the Duke Regeneration Center (DRC) from 2017 to 2025 and by Regeneromics at the Morgridge Institute for Research from 2025.
+
+We also thank DiscoverIT, the IT support and infrastructure team serving UW–Madison's Discovery Building, for their technical support and infrastructure.
+
+Parts of this documentation were developed and refined with assistance from ChatGPT (OpenAI), which helped improve clarity, organization, and readability.
