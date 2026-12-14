@@ -36,7 +36,7 @@ If you encounter an error during installation or while running the application, 
 
 ## Acknowledgments
 
-This work was supported by the Duke Regeneration Center (DRC) from 2017 to 2025 and by Regeneromics at the Morgridge Institute for Research from 2025.
+This work was supported by the Duke Regeneration Center (DRC) from 2017 to 2024 and by Regeneromics at the Morgridge Institute for Research from 2025.
 
 We also thank DiscoverIT, the IT support and infrastructure team serving UW–Madison's Discovery Building, for their technical support and infrastructure.
 
